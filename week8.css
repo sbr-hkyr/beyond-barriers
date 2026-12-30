@@ -31,3 +31,14 @@ td {color:#665c50}
   td:before {content:attr(data-label);font-weight:bold;color:var(--ink)}
   tr+tr {margin-top:1.5em}
 }
+#scores td:last-child {font-weight:bold;color:var(--wine)}
+#scores h3 {margin-top:1.8em}
+dt {font-size:1.1em}
+dd {margin:.25em 0 1em}
+.source {font-size:.9em;padding-top:1em;border-top:1px solid var(--gold)}
+@media print{
+  header,.hero img,.chapters,#links {display:none}
+  .hero div {width:100%}
+  tr,article {break-inside:avoid}
+  thead,tbody th {color:var(--ink);background:white}
+}
