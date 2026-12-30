@@ -8,7 +8,7 @@ header {padding:.7vw 3.5%;gap:3vw;border-bottom:2px solid var(--gold)}
 .brand svg {width:6.8vw;padding-right:1vw;margin-right:1vw;border-right:1px solid var(--gold)}
 nav {gap:3vw}
 nav a {padding:.35em 0;border-bottom:3px solid transparent}
-nav a:first-child,nav a:hover {color:var(--wine);border-color:currentColor}
+nav a[aria-current],nav a:hover {color:var(--wine);border-color:currentColor}
 .hero {position:relative;isolation:isolate;background:#fcf0dd}
 .hero img {position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:60% center;mask-image:linear-gradient(90deg,transparent,#000 25%);z-index:-1}
 .hero div {padding:4.6vw 0 4vw 6%;width:46%}
@@ -60,3 +60,8 @@ footer {background:var(--ink);color:white}
   .weeks details:nth-child(n) {padding:18px 0;border:0;border-top:1px solid #d7ad76}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.week-link {padding:0 2.8vw;font:bold 1.72vw Georgia;align-self:start}
+.week-link small {display:block;color:var(--wine);margin-bottom:.55em;font-size:max(13px,1.2vw)}
+.week-link:after {content:' →';color:var(--wine)}
+.week-link:hover {color:var(--wine)}
+@media(max-width:850px){.week-link {padding:18px 0;font-size:21px;border-top:1px solid #d7ad76}}
