@@ -30,3 +30,33 @@ footer {text-align:center;padding:2em;font-size:.8em}
   h1 {font-size:18vw}
   .hero p {font-size:20px;margin-bottom:22px}
 }
+.goals {display:grid;grid-template-columns:repeat(3,1fr);padding:1.45vw 3%;background:linear-gradient(120deg,#083a3c,var(--sea),#053738);color:white}
+.goals div {display:flex;align-items:center;justify-content:center;gap:1.6vw}
+.goals div+div {border-left:1px solid #ecb66e}
+.goals svg {width:5.4vw;stroke:#ffc16c;fill:none;stroke-width:2.5;stroke-linejoin:round}
+.goals b {display:block;font:bold 2.15vw Georgia}
+section[id] {padding:2.5vw 6%}
+h2 {display:flex;align-items:center;gap:2vw;font:bold clamp(28px,3.7vw,68px) Georgia;letter-spacing:-.04em;margin:0 0 .65em}
+h2:after {content:'';flex:1;height:2px;background:linear-gradient(90deg,var(--gold),#f4ce92,var(--gold))}
+.weeks {display:grid;grid-template-columns:repeat(3,1fr);row-gap:2.7em}
+details {padding:0 2.8vw;font-size:.9em;line-height:1.6}
+details:not(:nth-child(3n+1)) {border-left:1px solid var(--gold)}
+summary {list-style:none;font:bold 1.72vw Georgia;cursor:pointer;position:relative;padding-right:1.25em}
+summary:after {content:'→';position:absolute;right:0;bottom:0;color:var(--wine)}
+details[open] summary:after {content:'↓'}
+details[open] summary {margin-bottom:.55em}
+summary:hover,summary small {color:var(--wine)}
+summary small {display:block;margin-bottom:.55em;font-size:max(13px,1.2vw)}
+#amanah {background:#f6ebd9}
+section[id] p {max-width:68ch}
+footer {background:var(--ink);color:white}
+@media(max-width:850px){
+  .goals,.weeks {grid-template-columns:1fr;gap:0}
+  .goals div {justify-content:flex-start;padding:12px 7%;gap:20px}
+  .goals div+div {border:0;border-top:1px solid #ffffff40}
+  .goals svg {width:48px}
+  .goals b,summary {font-size:21px}
+  section[id] {padding:32px 6%}
+  .weeks details:nth-child(n) {padding:18px 0;border:0;border-top:1px solid #d7ad76}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
