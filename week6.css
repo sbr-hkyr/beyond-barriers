@@ -3,3 +3,18 @@
 .findings dd {margin:.55em 0 0;line-height:1.55}
 .findings dt {color:var(--wine)}
 @media(max-width:700px){.findings {grid-template-columns:1fr}}
+#empathy {background:#f6ebd9}
+.quadrants {display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--gold);margin:1.8em 0;border:1px solid var(--gold);position:relative}
+.quadrants article {background:var(--paper);padding:2em 3vw}
+.quadrants h3 {display:flex;align-items:center;gap:.55em;margin:0;font-size:1.7em;color:var(--wine)}
+.quadrants svg {width:1.2em;stroke:var(--sea);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.quadrants ul {margin:.85em 0 0;padding-left:1.25em}
+.quadrants li {margin-top:.55em;line-height:1.5}
+.quadrants li::marker {color:var(--wine)}
+@media(min-width:701px){
+  .quadrants:after {content:'✦';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--sea);color:#ffd593;border:3px double #ffd593;border-radius:50%;width:2em;text-align:center;font-size:1.5em;line-height:2}
+}
+@media(max-width:700px){
+  .quadrants {grid-template-columns:1fr}
+  .quadrants article {padding:1.5em}
+}
