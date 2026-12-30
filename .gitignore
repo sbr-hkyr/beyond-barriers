@@ -1,0 +1,6 @@
+*-preview.png
+*.pdf
+*.docx
+.env*
+.vscode/
+node_modules/
