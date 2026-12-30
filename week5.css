@@ -17,3 +17,18 @@ dd {margin:.6em 0 0;font-size:.92em;line-height:1.5}
   h1 {font-size:12vw}
 }
 @media(max-width:560px){.roles {grid-template-columns:1fr;gap:1.2em}}
+#map {background:#f6ebd9}
+table {width:100%;border-collapse:collapse;font-size:.92em;line-height:1.5}
+th,td {text-align:left;padding:1em;vertical-align:top;border-bottom:1px solid #cda66b}
+thead {background:var(--sea);color:white}
+tbody th {width:25%;font:bold 1.15em Georgia}
+td:last-child {width:28%}
+td b {color:var(--wine)}
+@media(max-width:700px){
+  table,tbody,tr,th,td {display:block}
+  thead {position:absolute;clip-path:inset(100%);width:1px;overflow:hidden}
+  tbody th,td:last-child {width:auto}
+  tr {border-top:1px solid var(--gold);padding:1em 0}
+  th,td {padding:.25em 0;border:none}
+  td:last-child:before {content:'Contact plan · ';font-weight:bold}
+}
