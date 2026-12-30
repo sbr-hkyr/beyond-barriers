@@ -1,0 +1,5 @@
+.findings {display:grid;grid-template-columns:1fr 1fr;gap:1.6em 4vw;margin-block:2em}
+.findings div {border-top:2px solid var(--gold);padding-top:1em}
+.findings dd {margin:.55em 0 0;line-height:1.55}
+.findings dt {color:var(--wine)}
+@media(max-width:700px){.findings {grid-template-columns:1fr}}

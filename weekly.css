@@ -1,0 +1,16 @@
+main small {color:var(--wine)}
+.hero div {width:54%;padding-block:3vw}
+.hero img {width:54%;object-position:50% 45%}
+.hero p {font-size:clamp(17px,1.45vw,24px);max-width:43ch;margin:0;line-height:1.45}
+h1 {font-size:6.3vw;line-height:.96}
+h2 {margin:.22em 0 .5em}
+h3,dt {font:bold 1.3em Georgia}
+@media(max-width:850px){
+  .hero div,.hero img {width:100%}
+  .hero div {padding-block:7%}
+  .hero img {height:42vw}
+  h1 {font-size:12vw}
+}
+.chapters {background:var(--sea);color:white;justify-content:space-around;padding:1em 5%;gap:1em;font:bold clamp(16px,1.65vw,30px) Georgia}
+.chapters a:hover {color:#ffd593}
+@media(max-width:600px){.chapters {display:grid;justify-content:start;gap:.25em;padding-left:6%}}
