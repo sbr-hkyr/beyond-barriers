@@ -18,3 +18,10 @@
   .quadrants {grid-template-columns:1fr}
   .quadrants article {padding:1.5em}
 }
+.source {font-size:.88em;line-height:1.6;margin-bottom:2em}
+@media print {
+  header,.hero img,.chapters,.button,.quadrants:after {display:none}
+  .hero div {width:100%}
+  .quadrants article,.findings div {break-inside:avoid}
+  .quadrants article {border:1px solid var(--gold)}
+}
