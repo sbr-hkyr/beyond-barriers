@@ -29,3 +29,23 @@ h1 {font-size:6.05vw;margin:.2em 0 0}
   .themes svg {grid-row:span 2;align-self:center;width:52px}
   .themes p {margin:0}
 }
+.jump {justify-content:space-between;gap:1em;flex-wrap:wrap}
+.jump h2 {margin:0;font-size:clamp(26px,3vw,58px)}
+.jump h2:after {display:none}
+.jump a {border:1px solid var(--gold);border-radius:5px;padding:.8em 1.25em;font-weight:bold}
+.jump b {color:var(--wine);margin-right:.6em}
+.jump a:hover {background:#f6ebd9;color:var(--wine)}
+#t6 {background:#f6ebd9}
+.analysis {display:grid;grid-template-columns:1fr 1fr;gap:6vw;line-height:1.45}
+.analysis h3 {font-size:1.6em;color:var(--wine);margin:.6em 0}
+dt {font:bold 1.15em Georgia}
+dd {margin:.35em 0 1.25em}
+ol {counter-reset:why;list-style:none;padding:0}
+li {position:relative;padding:0 0 1em 3em;counter-increment:why}
+li:before {content:counter(why);position:absolute;left:0;background:var(--sea);color:white;text-align:center;width:2em;border-radius:50%;font:bold 1em/2 Georgia}
+li:last-child:before {background:var(--wine)}
+li strong {display:block}
+@media(max-width:850px){
+  .analysis {grid-template-columns:1fr;gap:0}
+  .jump {display:grid;grid-template-columns:1fr;font-size:1em}
+}
